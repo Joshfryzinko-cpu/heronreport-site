@@ -34,36 +34,38 @@ POLITICS_QUERIES = [
     "Gulf County Franklin County Bay County Florida government news 2026",
     "Florida legislature law policy news 2026",
     "Florida governor DeSantis state government 2026",
-    # National — broad balanced coverage
-    "US Congress Senate House legislation news 2026",
-    "US economy jobs inflation consumer prices 2026",
-    "US military defense national security 2026",
-    "Marco Rubio secretary of state foreign policy 2026",
-    "Pete Hegseth Pentagon defense department 2026",
-    "JD Vance administration policy news 2026",
-    "US Supreme Court ruling decision 2026",
-    "Ukraine Russia war ceasefire diplomacy 2026",
-    "Israel Middle East foreign policy 2026",
-    "border immigration policy enforcement 2026",
-    "federal budget spending Congress 2026",
-    "US energy oil gas prices 2026",
-    "healthcare Medicare Medicaid policy 2026",
-    # Trump — 1 query max, enforced at 2/day
-    "White House executive order policy news 2026",
+    # National — centrist, issue-first framing (avoid partisan-outlet language)
+    "US Congress bipartisan legislation news 2026",
+    "US economy jobs inflation consumer prices analysis 2026",
+    "US national security defense policy explainer 2026",
+    "US foreign policy diplomacy news analysis 2026",
+    "US Supreme Court ruling decision explained 2026",
+    "Ukraine Russia war ceasefire diplomacy news 2026",
+    "Middle East foreign policy news analysis 2026",
+    "border immigration policy news 2026",
+    "federal budget spending Congress news 2026",
+    "US energy policy oil gas prices news 2026",
+    "healthcare Medicare Medicaid policy news 2026",
+    "US elections voting news nonpartisan 2026",
+    "federal courts judiciary news 2026",
+    "White House policy news both parties react 2026",
 ]
 
-# Max Trump-specific articles per daily publish run
+# Max single-topic-figure articles per daily publish run (keeps Politics balanced,
+# not dominated by coverage of any one person/administration)
 MAX_TRUMP_PER_RUN = 2
 # Max total articles shown on Politics page at one time
 MAX_POLITICS_ARTICLES = 18
 
 BUSINESS_QUERIES = [
-    "Florida entrepreneur small business success story 2026",
-    "Florida startup founder growth 2026",
-    "Florida Hispanic woman veteran owned business 2026",
-    "Florida business award recognition 2026",
-    "Florida restaurant shop opens expands 2026",
-    "Florida local business community story 2026",
+    "artificial intelligence industry news 2026",
+    "AI startup funding investment news 2026",
+    "AI warfare military technology news 2026",
+    "Pentagon defense department AI autonomous weapons 2026",
+    "defense contractor technology deal news 2026",
+    "AI chip semiconductor industry news 2026",
+    "tech industry business earnings news 2026",
+    "big tech company AI product launch 2026",
 ]
 
 INVESTIGATIONS_QUERIES = [
@@ -79,53 +81,51 @@ INVESTIGATIONS_QUERIES = [
 
 def categorize_politics(title, url):
     t = title.lower()
-    # Cabinet / administration officials
-    if any(k in t for k in ['hegseth','pentagon','defense department','secretary of defense']):
-        return 'Pentagon / Defense', '#7c2d12'
-    if any(k in t for k in ['rubio','secretary of state','state department','diplomacy','foreign policy']):
-        return 'Foreign Policy', '#374151'
-    if any(k in t for k in ['bondi','attorney general','doj','department of justice']):
-        return 'DOJ', '#7c2d12'
-    if any(k in t for k in ['noem','dhs','homeland security','ice','border patrol']):
-        return 'Border / DHS', '#b91c1c'
-    if any(k in t for k in ['bessent','treasury','tariff','trade','federal reserve']):
-        return 'Economy / Treasury', '#1e3a8a'
-    if any(k in t for k in ['kennedy','rfk','hhs','health','fda','cdc','vaccines']):
-        return 'Health / HHS', '#166534'
-    if any(k in t for k in ['burgum','interior','energy department','epa','natural resources']):
-        return 'Energy / Interior', '#166534'
-    if any(k in t for k in ['rollins','usda','agriculture','farm','food supply']):
-        return 'Agriculture', '#166534'
-    if any(k in t for k in ['vance','white house','administration','cabinet','executive']):
-        return 'Administration', '#b91c1c'
-    # Trump directly
-    if any(k in t for k in ['trump','executive order','president']):
-        return 'Trump / Policy', '#b91c1c'
-    if any(k in t for k in ['war','military','ukraine','russia','nato','israel','iran','defense']):
-        return 'War / Security', '#7c2d12'
-    if any(k in t for k in ['oil','gas','energy','fuel','diesel']):
-        return 'Energy', '#166534'
-    if any(k in t for k in ['economy','inflation','fed','spending','budget','debt']):
-        return 'Economy', '#1e3a8a'
+    # Florida local — keep first/highest priority
     if any(k in t for k in ['sheriff','fire','ems','rescue','bay county','gulf county','franklin']):
-        return 'Local Hero — FL Panhandle', '#0f766e'
+        return 'Local — FL Panhandle', '#0f766e'
+    if 'florida' in t:
+        return 'Florida', '#0f766e'
+    # National — neutral, issue-based categories (not framed around one official/party)
+    if any(k in t for k in ['pentagon','defense department','military','nato']):
+        return 'Defense & Security', '#374151'
+    if any(k in t for k in ['state department','diplomacy','foreign policy','ukraine','russia','israel','iran','middle east']):
+        return 'Foreign Policy', '#374151'
+    if any(k in t for k in ['doj','department of justice','attorney general','court','judiciary','judge','ruling']):
+        return 'Justice & Courts', '#374151'
     if any(k in t for k in ['border','immigration','deportation']):
-        return 'Border / Immigration', '#b91c1c'
+        return 'Immigration', '#374151'
+    if any(k in t for k in ['tariff','trade','federal reserve','economy','inflation','jobs','spending','budget','debt']):
+        return 'Economy', '#1e3a8a'
+    if any(k in t for k in ['health','fda','cdc','vaccine','medicare','medicaid']):
+        return 'Health Policy', '#166534'
+    if any(k in t for k in ['energy','oil','gas','fuel','epa','environment']):
+        return 'Energy & Environment', '#166534'
+    if any(k in t for k in ['agriculture','farm','food supply']):
+        return 'Agriculture', '#166534'
+    if any(k in t for k in ['congress','senate','house','legislation','bill']):
+        return 'Congress', '#374151'
+    if any(k in t for k in ['election','vote','ballot','campaign']):
+        return 'Elections', '#374151'
+    if any(k in t for k in ['white house','administration','executive order','president','trump']):
+        return 'White House', '#374151'
     return 'Politics', '#374151'
 
 def categorize_business(title):
     t = title.lower()
-    if any(k in t for k in ['restaurant','coffee','food','cafe','bar']):
-        return 'Restaurant', '#166534'
-    if any(k in t for k in ['startup','tech','ai','software','app']):
-        return 'Startup', '#1e3a8a'
-    if any(k in t for k in ['franchise','expand','opens','growth','new location']):
-        return 'Expansion', '#0f766e'
-    if any(k in t for k in ['award','entrepreneur','honor','recogni']):
-        return 'Entrepreneur', '#7c2d12'
-    if any(k in t for k in ['veteran','military']):
-        return 'Veteran-Owned', '#374151'
-    return 'Small Business', '#166534'
+    if any(k in t for k in ['warfare','autonomous weapon','military ai','drone swarm','lethal autonomous']):
+        return 'AI Warfare', '#7c2d12'
+    if any(k in t for k in ['pentagon','defense department','defense contractor','military contract']):
+        return 'Defense Tech', '#374151'
+    if any(k in t for k in ['chip','semiconductor','nvidia','gpu','hardware']):
+        return 'AI Hardware', '#1e3a8a'
+    if any(k in t for k in ['funding','raise','valuation','ipo','acquisition','merger','invest']):
+        return 'Tech Funding', '#166534'
+    if any(k in t for k in ['layoff','earnings','quarterly','stock','shares']):
+        return 'Tech Business', '#0f766e'
+    if any(k in t for k in ['artificial intelligence',' ai ','ai ','machine learning','chatbot','llm']):
+        return 'Artificial Intelligence', '#7c2d12'
+    return 'Technology', '#1e3a8a'
 
 def categorize_investigation(title):
     t = title.lower()
@@ -165,7 +165,7 @@ def process_story(raw, page_type, published_ids):
             with urllib.request.urlopen(req, timeout=12) as resp:
                 html2 = resp.read().decode('utf-8', errors='ignore')
                 import re as re2
-                m2 = re2.search(r'<meta[^>]*og:image[^>]*content=["\'\']([^\"\'']+)', html2, re2.IGNORECASE)
+                m2 = re2.search(r'<meta[^>]*og:image[^>]*content=["\']([^"\']+)', html2, re2.IGNORECASE)
                 if m2 and m2.group(1).startswith('http'):
                     img = get_og_image(m2.group(1))
         except: pass

@@ -772,5 +772,32 @@
       "law": "PHOTOS: On National First Responders Day, Senator Moody Recognizes Seven of Florida\u2019s Finest - Senator Moody (.gov)",
       "fire": "Chief Financial Officer Blaise Ingoglia Awards Over $1.4 Million to Support Florida Fire Departments - The Florida Department of Financial Services"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "time_utc": "2026-12-06T22:25:05.209594+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.clickorlando.com/news/politics/2026/12/02/no-special-session-gov-desantis-puts-decision-on-the-legislature/",
+          "https://www.cbsnews.com/miami/live-updates/florida-midterm-elections-2026/",
+          "https://www.cbsnews.com/miami/news/facing-south-florida-ron-desantis-legacy-december-2026/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://3dvf.com/en/siggraph-asia-2026-ai-meets-artistic-intelligence/",
+          "https://note.com/toshihirokaseda/n/n4cbba1d48065?hl=en",
+          "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
