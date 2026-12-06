@@ -799,5 +799,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-06",
+    "time_utc": "2026-12-06T22:28:17.258223+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.ogj.com/general-interest/government/news/55422563/us-congress-passes-sweeping-bipartisan-permitting-reform-legislation",
+          "https://www.pv-magazine.com/2026/12/03/us-congress-passes-sweeping-federal-energy-permitting-reform/",
+          "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://news.crunchbase.com/venture/voice-ai-startup-funding-peaks-2026/",
+          "https://finance.yahoo.com/technology/ai/articles/network-centric-warfare-global-strategic-142300917.html",
+          "https://thenextweb.com/news/pentagon-ai-deals-anthropic-safety-limits"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
