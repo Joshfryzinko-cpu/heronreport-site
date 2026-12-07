@@ -826,5 +826,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-07",
+    "time_utc": "2026-12-07T14:27:21.204838+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.wsws.org/en/articles/2026/12/05/wgvw-d05.html",
+          "https://www.scotusblog.com/2026/11/trump-administration-asks-supreme-court-to-block-lower-court-ruling-keeping-protected-status-in-/",
+          "https://www.yahoo.com/news/politics/articles/zelenskyy-says-won-t-accept-153006599.html"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://finance.yahoo.com/technology/ai/articles/weaver-capital-chairman-chiu-hsiao-124700337.html",
+          "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-startup-ai-hay-raises-over-26m-in-total-funding-5153389.html",
+          "https://www.jns.org/news/israel-news/idf-chief-announces-formation-of-new-ai-and-space-military-branches"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
