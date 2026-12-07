@@ -226,18 +226,37 @@ def detect_location(title):
 # ─── Per-page publishers ──────────────────────────────────────────────────────
 
 def prune_to_max_articles(html, max_articles, css_class):
-    """Remove oldest day-sections to keep total article count at max_articles."""
-    import re
+    """Remove oldest day-sections to keep total article count at max_articles.
+    Sections are sliced by day-sep START positions (one section = from this
+    day-sep to the next), not by a naive non-greedy regex spanning into
+    card-grid — that old approach stopped at the FIRST nested </div> inside
+    the first card and silently matched almost nothing.
+
+    Guards against the legacy backlog (cards published before day-sep date
+    headers existed, so they sit after the newest day-sep with no day-sep of
+    their own bounding them): any candidate "section" bigger than a normal
+    day's batch is almost certainly that whole backlog swept in by the slice,
+    not one day's stories -- skip pruning entirely rather than risk deleting
+    most of the page's real content in one `html.replace`."""
     cards = re.findall(rf'<article\b[^>]*class="{css_class}"[^>]*>.*?</article>', html, re.DOTALL)
     if len(cards) <= max_articles:
         return html
-    # Find and remove the oldest day-sections from the bottom
-    sections = re.findall(r'<div class="day-sep">.*?</div>\s*<div class="card-grid">.*?</div>', html, re.DOTALL)
+    starts = [m.start() for m in re.finditer(r'<div class="day-sep">', html)]
+    if not starts:
+        return html
+    ends = starts[1:] + [len(html)]
+    sections = [html[s:e] for s, e in zip(starts, ends)]
     excess = len(cards) - max_articles
     removed = 0
     for section in reversed(sections):
-        section_cards = re.findall(rf'<article\b[^>]*class="{css_class}"', section)
         if removed >= excess:
+            break
+        section_cards = re.findall(rf'<article\b[^>]*class="{css_class}"', section)
+        if not section_cards:
+            continue
+        if len(section_cards) > 10:
+            print(f"  prune: skipping abnormal {len(section_cards)}-card section "
+                  f"(likely legacy backlog, not a real day) -- leaving it alone")
             break
         html = html.replace(section, '', 1)
         removed += len(section_cards)

@@ -329,15 +329,23 @@ def build_day_section(date_label, stories, css_class='biz-card'):
 # ─── Page injection ───────────────────────────────────────────────────────────
 
 def inject_section_before(html, new_section, marker='<div class="day-sep">'):
-    """Insert new_section before the first existing section (newest-first order)."""
+    """Insert new_section before the first existing section (newest-first order).
+    Falls back to right after the grid-wrap div's opening tag when no day-sep
+    section exists yet (grid-wrap may carry extra attributes like a style=,
+    so match it with a regex rather than a brittle exact substring)."""
     idx = html.find(marker)
-    if idx == -1:
-        # Find grid-wrap div and insert after it
-        idx = html.find('<div class="grid-wrap">')
-        if idx != -1:
-            close = html.find('>', idx) + 1
-            return html[:close] + '\n' + new_section + html[close:]
-    return html[:idx] + new_section + '\n' + html[idx:]
+    if idx != -1:
+        return html[:idx] + new_section + '\n' + html[idx:]
+    m = re.search(r'<div class="grid-wrap"[^>]*>', html)
+    if m:
+        close = m.end()
+        return html[:close] + '\n' + new_section + html[close:]
+    # Last resort: neither anchor exists — insert before </body> rather than
+    # silently splicing into the last character of the file.
+    body_idx = html.rfind('</body>')
+    if body_idx != -1:
+        return html[:body_idx] + new_section + '\n' + html[body_idx:]
+    return html + '\n' + new_section
 
 
 def today_label():
