@@ -853,5 +853,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-08",
+    "time_utc": "2026-12-08T00:19:55.743624+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.yahoo.com/news/us/articles/congressional-leaders-reach-bipartisan-safety-192514438.html",
+          "https://www.csmonitor.com/World/Europe/2026/1202/russia-ukraine-war-peace-talks-europe-nato",
+          "https://www.snopes.com/news/2026/10/27/melania-trump-pope-ukraine-ceasefire/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.tdworld.com/utility-business/article/55423501/year-in-review-the-most-listened-to-td-world-live-podcast-episodes-of-2026",
+          "https://finance.yahoo.com/technology/ai/articles/physical-ai-funding-surged-2026-170700275.html",
+          "https://finance.yahoo.com/technology/articles/global-military-one-way-attack-154400361.html"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
