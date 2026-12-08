@@ -880,5 +880,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-08",
+    "time_utc": "2026-12-08T11:01:10.746164+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.theepochtimes.com/business/federal-reserve-kicks-off-final-policy-meeting-of-2026-post-6133829",
+          "https://legaldesire.com/intel-v-squires-supreme-court-uspto/",
+          "https://www.eurasiareview.com/23112026-structural-shift-in-belarusian-foreign-policy-in-2026-analysis/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://finance.yahoo.com/media-advertising/articles/hop-demonstrates-advanced-ai-media-205900240.html",
+          "https://www.nextgov.com/artificial-intelligence/2026/12/pentagon-developing-baseline-ai-training-personnel/417617/",
+          "https://www.military.com/google-deepmind-staffers-quit-over-military-ai-as-drone-ceo-warns-of-risk"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
