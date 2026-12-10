@@ -934,5 +934,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-10",
+    "time_utc": "2026-12-10T00:37:00.205792+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://floridaphoenix.com/2026/12/08/could-legislation-clarify-confusion-about-florida-cities-adherence-to-287g-agreements/",
+          "https://www.foodbusinessnews.net/articles/31467-congress-unveils-long-awaited-farm-bill",
+          "https://nypost.com/2026/12/09/us-news/congress-moves-to-clamp-down-on-nvidia-chip-sales-to-china-in-wake-of-ceos-alleged-spy-scandal/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://finance.yahoo.com/technology/ai/articles/global-clean-energys-flamelit-division-143000685.html",
+          "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+          "https://finance.yahoo.com/technology/ai/articles/san-francisco-ai-startup-reaches-152000118.html"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
