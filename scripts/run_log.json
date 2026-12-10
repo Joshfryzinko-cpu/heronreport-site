@@ -961,5 +961,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-10",
+    "time_utc": "2026-12-10T11:01:10.460572+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://lasvegassun.com/news/2026/dec/10/us-permitting-reform-bill-is-welcome-bipartisanshi/",
+          "https://goldsilver.com/industry-news/goldsilver-news/us-jobs-report-gold-inflation-december-2026/",
+          "https://legaldesire.com/salazar-v-paramount-global-supreme-court-vppa/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.fool.com/investing/2026/12/02/not-micron-not-sandisk-this-artificial-intelligence-ai-chip-stock-will-be-the-biggest-winner-of-the-memory-boom-in-2027/",
+          "https://markets.businessinsider.com/news-release/2026/12/07/3416597/28124/en/global-military-one-way-attack-owa-drone-market-and-technology-forecast-to-2034-ai-autonomy-mass-production-and-localization-create-new-defense-growth-opportunities-3ev1s4",
+          "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
