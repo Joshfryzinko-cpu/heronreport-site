@@ -988,5 +988,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-11",
+    "time_utc": "2026-12-11T03:02:14.496253+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://floridaphoenix.com/2026/12/10/florida-poised-to-execute-the-50th-death-row-inmate-since-desantis-took-office/",
+          "https://www.nydailynews.com/2026/12/10/congress-government-funding/",
+          "https://www.naco.org/news/us-senate-passes-small-county-pilt-parity-act"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://finance.yahoo.com/technology/ai/articles/deep-learning-market-reach-usd-162300380.html",
+          "https://www.realcleardefense.com/cyber-warfare/articles/ai-is-shrinking-americas-cyber-defense-window-2026-12-08",
+          "https://thedefensepost.com/2026/12/10/us-air-force-engine-technology-pool/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
