@@ -1015,5 +1015,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-12",
+    "time_utc": "2026-12-12T03:02:22.836537+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.clickorlando.com/news/politics/2026/12/11/new-bill-of-rights-proposed-for-florida-inmates-heres-the-full-list/",
+          "https://www.nationalreview.com/news/maha-revolts-against-the-farm-bill",
+          "https://www.ibtimes.sg/us-inflation-cools-gas-prices-drop-grocery-bills-housing-costs-keep-rising-97348"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://finance.yahoo.com/technology/ai/articles/fintech-tv-announces-launch-ai-213500097.html",
+          "https://www.waow.com/news/ntc-selected-for-national-artificial-intelligence-mentorship/article_cb67da22-e582-4cfc-ac7d-f99b6a932ce5.html",
+          "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
