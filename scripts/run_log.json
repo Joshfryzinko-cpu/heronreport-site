@@ -1042,5 +1042,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-13",
+    "time_utc": "2026-12-13T01:49:01.773350+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://floridaphoenix.com/2026/12/11/food-financing-could-be-off-the-table-for-florida-legislature-in-2027-under-snap-compromise/",
+          "https://justthenews.com/nation/states/center-square/five-year-federal-farm-bill-passes-us-house-heads-senate",
+          "https://redstate.com/kyle-becker/2026/12/08/ninth-circuit-accused-of-defying-supreme-court-with-head-scratching-ruling-on-trump-deportations-n2210277"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.fool.com/coverage/better-buy/2026/12/12/nvidia-vs-taiwan-semiconductor-manufacturing-which-artificial-intelligence-stock-is-a-better-buy-for-2027/",
+          "https://punchng.com/industry-leaders-seek-stronger-automation-culture-at-isanac-2026/",
+          "https://www.analyticsinsight.net/news/crypto-startup-formation-drops-91-in-2026-as-ai-attracts-venture-capital"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
