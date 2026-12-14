@@ -1069,5 +1069,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-14",
+    "time_utc": "2026-12-14T01:34:34.218878+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.iss.europa.eu/publications/analysis/levers-influence-middle-east-and-gulf-talking-power",
+          "https://www.iss.europa.eu/publications/analysis/levers-influence-middle-east-and-gulf-securing-interests",
+          "https://hoodline.com/2026/12/hillary-clinton-credits-trump-on-border-says-his-deportation-numbers-trail-bill-clinton-s/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.yahoo.com/news/world/articles/china-showcases-1-010-drone-140000095.html",
+          "https://finance.yahoo.com/technology/articles/kratos-receives-approximate-70-million-130000896.html",
+          "https://www.fool.com/investing/2026/12/12/not-nvidia-not-micron-the-ai-chip-stock-i-m-buying-on-the-dip-heading-into-2027/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
