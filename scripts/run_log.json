@@ -1096,5 +1096,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-15",
+    "time_utc": "2026-12-15T07:21:38.888622+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.seafoodsource.com/news/us-congress-averts-government-shutdown-house-passes-farm-bill",
+          "https://www.businessinsider.com/ai-boom-crushing-us-economy-money-jobs-2026-12",
+          "https://www.inkl.com/news/walmart-tariff-refunds-lawsuit-supreme-court-ieepa-ruling-rollbacks-and-shopper-claims-explained"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://finance.yahoo.com/technology/ai/articles/jones-walker-unveils-2026-ai-152400381.html",
+          "https://www.crn.com/news/ai/2026/cloud-database-star-clickhouse-boosts-its-valuation-to-25b-with-latest-funding-round",
+          "https://theintercept.com/2026/09/08/military-ai-weapons-contracts-openai-anthropic-google/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
