@@ -1123,5 +1123,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-16",
+    "time_utc": "2026-12-16T04:39:27.142673+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.clickorlando.com/news/local/2026/12/15/i-will-not-serve-florida-gov-desantis-shuts-down-election-rumors/",
+          "https://www.freshfruitportal.com/news/2026/12/15/farm-bill-senate/",
+          "https://pv-magazine-usa.com/2026/12/15/house-passes-bipartisan-farm-bill-reversing-usda-restrictions-on-rural-solar/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://variety.com/lists/top-ten-ai-stories-hollywood-2026/?source=newscura",
+          "https://finance.yahoo.com/technology/ai/articles/3rd-annual-globee-awards-artificial-133500639.html",
+          "https://finance.yahoo.com/technology/ai/articles/nvision-global-named-finalist-10-134700295.html"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
