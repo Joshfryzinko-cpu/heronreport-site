@@ -1150,5 +1150,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-17",
+    "time_utc": "2026-12-17T11:01:37.191904+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://propakistani.pk/2026/12/17/us-senate-approves-chinese-car-ban-that-could-last-decades/",
+          "https://www.yahoo.com/news/politics/articles/epstein-files-bill-trump-vetoes-051434282.html",
+          "https://www.pepperdine.edu/newsroom/articles/pepperdine-institute-for-diplomacy-security-and-innovation-and-foreign-policy-magazine-hosts-g20-discussion-on-us-china.htm"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.crn.com/news/security/2026/the-10-hottest-ai-native-cybersecurity-startups-of-2026",
+          "https://www.catholicsun.org/2026/12/15/pope-leos-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-warfare-and-space/",
+          "https://finance.yahoo.com/technology/ai/articles/digital-battlefield-global-strategic-business-144700527.html"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
