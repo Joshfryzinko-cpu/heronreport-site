@@ -1177,5 +1177,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-18",
+    "time_utc": "2026-12-18T11:00:36.191997+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.wlrn.org/health/2026-12-17/two-health-laws-for-kids-in-florida-stall-in-the-states-hands",
+          "https://www.ms.now/news/ossoff-report-alligator-alcatraz-abuses-desantis-immigration",
+          "https://www.yahoo.com/news/politics/articles/editorial-desantis-leave-behind-terrible-143500068.html"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.oneindia.com/in-news/icicai-2026-intelligent-computing-ai-conference-jabalpur-global-researchers-012-8293207.html",
+          "https://hms.harvard.edu/news/harvard-medical-schools-top-science-news-2026",
+          "https://www.fool.com/investing/2026/12/15/not-nvidia-not-broadcom-if-i-could-buy-and-hold-only-1-artificial-intelligence-ai-chip-stock-through-2030-it-would-be-this-one/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
