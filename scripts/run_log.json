@@ -1204,5 +1204,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-19",
+    "time_utc": "2026-12-19T11:00:35.301828+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.clickorlando.com/news/florida/2026/12/19/florida-gov-desantis-issues-executive-order-to-ward-against-terrorist-threats/",
+          "https://www.naco.org/news/congress-passes-bipartisan-farm-bill-key-county-wins-heads-presidents-desk",
+          "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://ijr.com/discover/tech-2026-12-15-pope-leo-urges-global-limits-military-ai-6ed313a9",
+          "https://spectrumlocalnews.com/us/snplus/news/2026/02/26/anthropic-ceo-says-ai-company--cannot-in-good-conscience-accede--to-pentagon-s-demands",
+          "https://spectrumlocalnews.com/us/snplus/politics/2026/02/27/trump-orders-federal-agencies-phase-out-anthropic-ai-technology"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
