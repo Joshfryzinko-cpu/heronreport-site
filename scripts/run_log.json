@@ -1231,5 +1231,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-20",
+    "time_utc": "2026-12-20T11:00:33.786361+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.wusf.org/health-news-florida/2026-12-18/two-health-laws-kids-florida-stall-states-hands",
+          "https://www.scotusblog.com/2026/11/supreme-court-turns-down-dei-related-disputes-and-second-amendment-challenge-to-gun-bans-in-sens/",
+          "https://www.ewtnnews.com/world/europe/russia-says-it-will-cease-hostilities-for-catholic-and-orthodox-christmas-and-for-the-new-year"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://finance.yahoo.com/technology/ai/articles/ai-chips-ai-surge-accelerates-113719623.html",
+          "https://www.fool.com/investing/2026/05/08/the-best-ai-chips-stocks-to-buy-right-now-in-2026/",
+          "https://finance.yahoo.com/technology/ai/articles/jinxin-technology-reports-cumulative-gmv-140000352.html"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
