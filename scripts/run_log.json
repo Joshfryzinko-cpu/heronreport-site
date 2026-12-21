@@ -1258,5 +1258,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-21",
+    "time_utc": "2026-12-21T19:40:37.070034+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.mercurynews.com/2026/12/21/us-spy-powers-temporary-extension/",
+          "https://moultrieobserver.com/2026/12/21/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/",
+          "https://www.kcra.com/article/how-the-economy-changed-in-2026-charts/74699207"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://finance.yahoo.com/technology/ai/articles/autonomous-driving-simulation-world-models-170800070.html",
+          "https://finance.yahoo.com/technology/ai/articles/freshness-prediction-ai-market-forecast-145200897.html",
+          "https://www.siliconindia.com/article/2026-startup-investment-review-biggest-deals-emerging-sectors-and-funding-trends-in-india-nid-243547-cid-106.html"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
