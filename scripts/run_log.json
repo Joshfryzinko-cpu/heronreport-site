@@ -1285,5 +1285,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-22",
+    "time_utc": "2026-12-22T00:12:27.345058+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://floridaphoenix.com/2026/12/21/desantis-again-suspends-state-attorney-monique-worrell/",
+          "https://cryptobriefing.com/congress-passes-death-bets-act-prediction-markets/",
+          "https://www.wjcl.com/article/how-the-economy-changed-in-2026-charts/74699207"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.bostonherald.com/2026/12/21/nvidia-importance-explainer/",
+          "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/",
+          "https://www.military.com/tech-companies-claim-russia-used-us-ai-tools-to-trick-foreigners-into-joining-ukraine-war"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
