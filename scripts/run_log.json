@@ -1312,5 +1312,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-23",
+    "time_utc": "2026-12-23T17:01:40.415967+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.yahoo.com/news/politics/articles/every-florida-county-responded-amendment-173505179.html",
+          "https://www.news4jax.com/news/local/2026/12/17/e-bike-riders-could-face-new-license-rules-under-florida-senate-bill/",
+          "https://www.newsweek.com/list-of-new-florida-laws-taking-effect-in-2027-12847002"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://markets.businessinsider.com/newsroom/en/business-and-professional-services/smx-takes-artificial-intelligence-beyond-the-digital-world-and-i-1564026-m90ieq",
+          "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+          "https://www.cnbctv18.com/business/startup/indias-startup-ecosystem-sees-funding-reset-in-2026-as-investors-turn-selective-20058965.htm"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
