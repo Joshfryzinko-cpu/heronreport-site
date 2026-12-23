@@ -1339,5 +1339,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-23",
+    "time_utc": "2026-12-23T20:26:40.425856+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.yahoo.com/news/politics/articles/trump-hesitates-sign-ai-chip-075708104.html",
+          "https://www.twincities.com/2026/12/23/farm-bill-snap-ethanol/",
+          "https://thediplomat.com/2026/12/assessing-us-maldives-ties-in-2026/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.unite.ai/nvidia-invests-at-least-70b-in-2026-across-148-funding-rounds/",
+          "https://finance.yahoo.com/technology/ai/articles/battlefield-artificial-intelligence-ai-market-150200225.html",
+          "https://www.crn.com/news/security/2026/10-biggest-ai-powered-cyberattacks-and-breaches-in-2026"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
