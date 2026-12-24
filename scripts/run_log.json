@@ -1366,5 +1366,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-24",
+    "time_utc": "2026-12-24T11:00:32.614405+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.newsweek.com/florida-officials-prepare-for-mass-layoffs-after-property-tax-cuts-12858617",
+          "https://www.marketpulse.com/markets/us-economic-growth-gains-momentum-what-fed-do-in-2027/",
+          "https://www.arise.tv/oshoma-appeal-court-adc-ruling-places-atikus-2027-presidential-ticket-in-legal-jeopardy/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.kpbs.org/news/science-technology/2026/12/24/ai-threatens-security-online-but-these-secret-cold-war-broadcasts-remain-uncrackable",
+          "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
+          "https://www.washingtontechnology.com/opinion/2026/12/when-defense-acquisition-changes-contractors-must-change-too/417708/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
