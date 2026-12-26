@@ -1447,5 +1447,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-26",
+    "time_utc": "2026-12-26T22:22:31.314735+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.clickorlando.com/news/florida/2026/12/26/florida-squeeze-new-proposal-for-merging-counties-after-amendment-3/",
+          "https://www.yahoo.com/news/world/articles/ukraines-zelenskyy-warns-russia-could-185704344.html",
+          "https://www.yahoo.com/news/world/articles/russia-ukraine-mutual-attacks-post-203317873.html"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://247wallst.com/investing/2026/12/26/trump-wont-veto-congresss-ai-chip-bill-now-china-is-warning-of-economic-chaos/",
+          "https://www.investors.com/tag/chip-stocks-and-semiconductor-industry-news/",
+          "https://www.fool.com/earnings/call-transcripts/2026/11/16/niu-tech-niu-q3-2026-earnings-call-transcript/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
