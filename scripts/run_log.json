@@ -1420,5 +1420,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-26",
+    "time_utc": "2026-12-26T16:01:43.521704+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://thedailyrecord.com/2026/12/21/senate-punts-defense-bill-passes-college-sports-pay-measure/",
+          "https://www.cfr.org/articles/from-the-iran-war-to-gas-prices-how-foreign-policy-is-driving-the-2026-midterms",
+          "https://www.newsday.com/news/nation/immigration-border-oklahoma-city-women-children-families-p47364"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.meritalk.com/articles/2026-in-review-major-defense-technology-developments/",
+          "https://www.meritalk.com/articles/2026-in-review-major-defense-technology-developments/",
+          "https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
