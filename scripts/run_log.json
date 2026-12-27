@@ -1474,5 +1474,31 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-27",
+    "time_utc": "2026-12-27T16:48:04.196083+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.yahoo.com/news/politics/articles/know-lawsuits-could-reshape-florida-102900240.html",
+          "https://legaldesire.com/citizens-united-v-fec/",
+          "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
+        ]
+      },
+      "business": {
+        "count": 2,
+        "urls": [
+          "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+          "https://www.aa.com.tr/en/science-technology/ai-race-record-investments-security-concerns-shape-global-tech-sector-in-2026/4170970"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
