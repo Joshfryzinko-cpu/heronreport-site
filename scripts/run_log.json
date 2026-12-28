@@ -1500,5 +1500,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-28",
+    "time_utc": "2026-12-28T20:37:39.984373+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.yahoo.com/news/politics/articles/trump-signs-law-upping-compensation-164937558.html",
+          "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+          "https://el-balad.com/17080431"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://finance.yahoo.com/technology/ai/articles/ai-now-big-part-layoffs-140500473.html",
+          "https://www.analyticsinsight.net/news/ai-startups-raise-us446-million-in-five-funding-deals-in-december-2026",
+          "https://www.businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
