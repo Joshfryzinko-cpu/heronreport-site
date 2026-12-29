@@ -1553,5 +1553,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-29",
+    "time_utc": "2026-12-29T11:00:55.141654+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.wlrn.org/government-politics/2026-12-29/5-big-moments-that-shaped-an-eventful-2026-in-florida-politics",
+          "https://foreignpolicy.com/2026/12/01/melania-trump-russia-ukraine-war-diplomacy-cease-fire/",
+          "https://hoodline.com/2026/12/supreme-court-sends-texas-baby-food-lawsuit-back-after-jurisdiction-fumble/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/",
+          "https://www.fool.com/investing/2026/12/29/got-usd5-000-to-invest-1-dirt-cheap-artificial-intelligence-ai-memory-stock-to-buy-in-2027/",
+          "https://www.fool.com/earnings/call-transcripts/2026/11/13/inve-tech-inve-q3-2026-earnings-call-transcript/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
