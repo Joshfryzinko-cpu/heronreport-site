@@ -1527,5 +1527,31 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-29",
+    "time_utc": "2026-12-29T00:06:49.465874+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.chicagotribune.com/2026/12/28/column-ai-congress-foreign-policy-year-ahead-shackelford/",
+          "https://www.el-balad.com/17080431",
+          "https://www.wgbh.org/news/local/2026-12-28/over-100-immigration-stories-in-2026-a-reporter-looks-back-on-a-tumultuous-year"
+        ]
+      },
+      "business": {
+        "count": 2,
+        "urls": [
+          "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+          "https://www.analyticsinsight.net/technology/the-global-chip-race-in-2026-who-leads-the-semiconductor-battle"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
