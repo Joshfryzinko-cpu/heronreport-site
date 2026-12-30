@@ -1607,5 +1607,14 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-30",
+    "time_utc": "2026-12-30T18:10:44.242724+00:00",
+    "type": "heroes",
+    "count": 1,
+    "heroes": {
+      "fire": "Florida firefighters face staffing cuts after Amendment 3 passes"
+    }
   }
 ]
