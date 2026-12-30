@@ -1580,5 +1580,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2026-12-30",
+    "time_utc": "2026-12-30T15:19:26.510824+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.cbsnews.com/miami/news/new-florida-laws-2027-amendment-3-dei-taxes/",
+          "https://www.wlrn.org/government-politics/2026-12-30/new-florida-laws-taking-effect-jan-1",
+          "https://hoodline.com/2026/12/us-economy-grew-4-3-in-2026-but-42-of-families-report-hardship/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.prnewswire.com/news-releases/the-robot-daily-launches-ai-powered-global-news-platform-covering-humanoid-robotics-and-embodied-ai-302976331.html",
+          "https://www.mcall.com/2026/12/30/ai-turbulent-2026/",
+          "https://panasiabiz.com/121443/india-startup-crisis-2026-ceo-exits-funding/"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
