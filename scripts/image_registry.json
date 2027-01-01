@@ -1999,6 +1999,29 @@
       ],
       "story_context": "Historical Red Tide Events in St. Joseph Bay chart (Nov 25 update)",
       "added": "2026-11-25"
+    },
+    {
+      "local_path": "/img/stories/8068ee076743b40e.png",
+      "source_url": "provided_by_user:hope-lime-frog.png",
+      "md5": "8068ee076743b40e3a90e40f3d40faf1",
+      "used_on": [
+        "gulf-franklin-county-consolidation.html",
+        "section-investigations.html"
+      ],
+      "story_context": "Heron Report original graphic: 50-county consolidation map, Gulf+Franklin merger highlighted",
+      "added": "2027-01-01",
+      "size_bytes": 320619
+    },
+    {
+      "local_path": "/img/stories/b726189a2feb1deb.png",
+      "source_url": "provided_by_user:mind-silver-white.png",
+      "used_on": [
+        "gulf-franklin-county-consolidation.html"
+      ],
+      "story_context": "Heron Report original graphic: 30-county consolidation map, Calhoun+Liberty+Gulf+Franklin merger highlighted",
+      "added": "2027-01-01",
+      "md5": "b726189a2feb1deba10c9bce364c2ed3",
+      "size_bytes": 418376
     }
   ],
   "last_updated": "2026-11-25",
