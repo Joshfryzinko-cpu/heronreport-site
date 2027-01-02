@@ -1670,5 +1670,32 @@
       }
     },
     "errors": []
+  },
+  {
+    "date": "2027-01-02",
+    "time_utc": "2027-01-02T11:00:28.299237+00:00",
+    "pages": {
+      "politics": {
+        "count": 3,
+        "urls": [
+          "https://www.cfpublic.org/2026-12-29/5-big-moments-that-shaped-an-eventful-2026-in-florida-politics",
+          "https://www.thedailyscrumnews.com/president-trump-signs-five-year-farm-bill-into-law-in-florida/",
+          "https://www.kttn.com/josh-hawley-reviews-2026-legislation-funding-and-senate-hearings/"
+        ]
+      },
+      "business": {
+        "count": 3,
+        "urls": [
+          "https://www.analyticsinsight.net/artificial-intelligence/top-artificial-intelligence-news-websites-to-follow-in-2026",
+          "https://www.analyticsinsight.net/technology/most-read-news-of-2026-top-stories-that-captured-readers-attention-analytics-insight",
+          "https://www.ynetnews.com/tech-and-digital/article/b1jdewvzqx"
+        ]
+      },
+      "investigations": {
+        "count": 0,
+        "urls": []
+      }
+    },
+    "errors": []
   }
 ]
